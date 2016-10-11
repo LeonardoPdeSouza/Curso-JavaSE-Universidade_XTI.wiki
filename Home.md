@@ -1,3 +1,7 @@
+# Curso on-line de Java SE 7 da Universidade XTI 
+
+## Curso aborda os seguintes temas:
+
 [001 - Introdução]()
 
 [002 - Hardware e Software]()
